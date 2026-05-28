@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const Circle_1 = require("./Circle");
+const Rectangle_1 = require("./Rectangle");
+const Shape_1 = require("./Shape");
+let shape1 = new Shape_1.Shape(10, 20);
+console.log(shape1);
+console.log(shape1.getInfo());
+let circle1 = new Circle_1.Circle(4, 5, 6);
+console.log(circle1);
+console.log(circle1.getInfo());
+let rect1 = new Rectangle_1.Rectangle(4, 5, 6, 8);
+console.log(rect1);
+console.log(rect1.getInfo());
